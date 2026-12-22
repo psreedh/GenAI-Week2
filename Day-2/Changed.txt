@@ -1,0 +1,19 @@
+1. Base Reusable Template (tamil_prompt.json — Image 1)
+
+
+2. Controlled Image Variations (One Field Changed at a Time)
+Image 1 (Base): Uses tamil_prompt.json as above (time_of_day: "early morning", camera.shot: "medium wide").
+
+Image 2 (time_of_day changed only):
+
+
+Field changed: setting.time_of_day (with matching scale.composition / scale.esthetic / lighting cues so the sun angle stays consistent).
+
+
+
+3. Image 3 (camera.shot changed only):
+
+Field changed: camera.shot (tightens framing onto the pot and action).
+
+
+

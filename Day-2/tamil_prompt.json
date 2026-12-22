@@ -1,0 +1,39 @@
+{
+  "scale": {
+    "subject": "Tamil family gathered around a decorated brass pongal panai with a fresh turmeric plant tied around its neck, wearing Kanchipuram silk sarees and veshtis with mallipoo garlands",
+    "composition": "Medium wide eye-level shot on a 35mm lens, rule-of-thirds framing with sugarcane stalks flanking the hearth and Athangudi tile lines leading into the brass pot",
+    "action": "Milk and rice foaming over the rim of the brass pot as an elder guides a wooden ladle and family members raise hands in a Pongalo Pongal greeting",
+    "location": "Karaikudi Chettinad courtyard with carved teakwood pillars, Athangudi tile flooring, and a white-rice kolam at the threshold",
+    "esthetic": "Candid documentary photography at early morning dawn, soft natural light through courtyard rafters with warm hearth ember glow, natural film grain, burnished brass, Kanchipuram vermilion, turmeric gold, and sugarcane green palette"
+  },
+  "subject": "Tamil family in Kanchipuram silk sarees and veshtis with mallipoo garlands around a decorated brass pongal panai",
+  "setting": {
+    "place": "Karaikudi Chettinad courtyard with Athangudi tiles, teakwood pillars, and sugarcane stalks",
+    "era": "Contemporary heritage observance",
+    "time_of_day": "early morning"
+  },
+  "lighting": "Soft dawn sunlight filtering through courtyard eaves with warm hearth ember glow",
+  "camera": {
+    "shot": "medium wide",
+    "lens": "35mm",
+    "angle": "eye-level"
+  },
+  "palette": [
+    "burnished brass",
+    "Kanchipuram vermilion",
+    "turmeric gold",
+    "Athangudi terracotta",
+    "sugarcane green"
+  ],
+  "style": "candid documentary photography, natural skin textures, authentic environmental storytelling",
+  "aspect_ratio": "16:9",
+  "avoid": [
+    "generic Indian clichés",
+    "North Indian lehenga or sherwani",
+    "plastic flowers",
+    "AI-glossy skin",
+    "text",
+    "watermarks",
+    "HDR postcard look"
+  ]
+}
