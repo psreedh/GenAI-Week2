@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
